@@ -1,41 +1,90 @@
-Hi, I'm Roman 👋 · Привіт, я Роман
-🇺🇦 Українською (click to expand)
+<div align="center">
 
-I'm a [YOUR AGE]-year-old [YOUR STUDY: e.g. computer science] student in [YOUR COUNTRY/CITY]. I like [WHAT YOU LIKE: e.g. building things, understanding how stuff works, automating boring tasks]. Replace this paragraph with 2–3 sentences about you, in your own words.
+# Hi, I'm Roman 👋 · Привіт, я Роман
 
-🔭 Right now
-Building: stor-dopamine — [one line about what it does]
-Studying: [your university specialization]
-Learning: [technologies you are learning now]
-Next up: [your next goal, e.g. moving more of my uni projects onto GitHub]
-🧰 Stack
+</div>
 
-Languages & styling
+<details>
+<summary>🇺🇦 <b>Українською</b> (click to expand)</summary>
 
-Показати зображення
+<br />
 
-Frameworks & runtimes
+Я вивчаю програмування і паралельно роблю власні проєкти. Цікавлюся кібербезпекою і хочу розвиватися саме в цьому напрямку.
 
-Показати зображення
+### 🔭 Зараз
 
-DevOps & workflow
+- **Роблю:** [stor-dopamine](https://github.com/Roman767409/stor-dopamine), віртуальний інтернет-магазин, який допомагає робити менше імпульсивних покупок. Створений для університетського проєкту
+- **Навчаюся:** інформатика, спеціальність «Інженерія застосунків і хмарних систем»
+- **Вивчаю:** C++ та Python
+- **Далі:** кібербезпека та безпека в інтернеті, розробка власних застосунків
 
-Показати зображення
+### 📌 Проєкти
 
-<!-- Full list of icon names: https://skillicons.dev -->
-📌 Projects
-Project	What it is	Tech
-stor-dopamine	[Short description of the project]	Python
-Dorado	[What you did there, e.g. dashboard features, budget cycle switcher]	[Tech used]
+| Проєкт | Що це | Технології |
+| --- | --- | --- |
+| [stor-dopamine](https://github.com/Roman767409/stor-dopamine) | Віртуальний інтернет-магазин із симуляцією покупок, щоб робити менше імпульсивних покупок. Створений для університетського проєкту | Python, JavaScript, CSS |
+| [Dorado](https://github.com/DENI3401/Dorado) | Командний застосунок для контролю коштів і підписок. Я робив дашборд: контроль витрат і скільки бюджету використано | TypeScript, React, HTML, CSS |
 
-Показати зображення
+</details>
 
-⚡ Recent activity
-<!--START_SECTION:activity--> <!--END_SECTION:activity-->
-📊 GitHub stats
+---
 
-Показати зображення
+I'm learning programming and building my own projects along the way. I'm interested in cybersecurity and want to grow in that direction.
 
-🤝 Connect with me · Зв'язок
+## 🔭 Right now
 
-Telegram LinkedIn Email
+- **Building:** [stor-dopamine](https://github.com/Roman767409/stor-dopamine), a virtual online store that helps people make fewer impulse purchases. Created for a university project
+- **Studying:** Computer Science, specializing in Application and Cloud Systems Engineering
+- **Learning:** C++ and Python
+- **Next up:** cybersecurity and internet security, and building my own apps
+
+## 🧰 Stack
+
+**Languages & styling**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,ts,html,css&theme=dark" alt="languages" />
+</p>
+
+**Frameworks & runtimes**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react&theme=dark" alt="frameworks" />
+</p>
+
+**DevOps & workflow**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="tools" />
+</p>
+
+## 📌 Projects
+
+| Project | What it is | Tech |
+| --- | --- | --- |
+| [stor-dopamine](https://github.com/Roman767409/stor-dopamine) | A virtual online store with simulated purchases, designed to reduce impulse buying. Created for a university project | Python, JavaScript, CSS |
+| [Dorado](https://github.com/DENI3401/Dorado) | Team app for tracking money and subscriptions. I built the dashboard: spending control and how much of the budget is used | TypeScript, React, HTML, CSS |
+
+![stor-dopamine last commit](https://img.shields.io/github/last-commit/Roman767409/stor-dopamine?label=stor-dopamine%20last%20commit&style=flat)
+
+## ⚡ Recent activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+## 📊 GitHub stats
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Roman767409&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Roman767409&layout=compact&langs_count=6&theme=github_dark&hide_border=true" alt="Top languages" />
+</p>
+
+## 🤝 Connect with me · Зв'язок
+
+<!--
+<p>
+  <a href="https://t.me/YOUR_TELEGRAM"><img src="https://img.shields.io/badge/TELEGRAM-@YOUR__TELEGRAM-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-YOUR%20NAME-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/EMAIL-YOUR__EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+-->
