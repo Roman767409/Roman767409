@@ -70,6 +70,11 @@ I'm learning programming and building my own projects along the way. I'm interes
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
+1. 🎉 Merged PR [#48](https://github.com/DENI3401/Dorado/pull/48) in [DENI3401/Dorado](https://github.com/DENI3401/Dorado)
+2. 💪 Opened PR [#48](https://github.com/DENI3401/Dorado/pull/48) in [DENI3401/Dorado](https://github.com/DENI3401/Dorado)
+3. 🎉 Merged PR [#43](https://github.com/DENI3401/Dorado/pull/43) in [DENI3401/Dorado](https://github.com/DENI3401/Dorado)
+4. 💪 Opened PR [#43](https://github.com/DENI3401/Dorado/pull/43) in [DENI3401/Dorado](https://github.com/DENI3401/Dorado)
+5. 🎉 Merged PR [#40](https://github.com/DENI3401/Dorado/pull/40) in [DENI3401/Dorado](https://github.com/DENI3401/Dorado)
 <!--END_SECTION:activity-->
 
 ## 📊 GitHub stats
