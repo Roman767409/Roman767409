@@ -1,16 +1,46 @@
-## Hi there 👋
+Hi, I'm Roman 👋
 
-<!--
-**Roman767409/Roman767409** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a [YOUR AGE]-year-old [YOUR STUDY: e.g. computer science] student in [YOUR COUNTRY/CITY]. I like [WHAT YOU LIKE: e.g. building things, understanding how stuff works, automating boring tasks]. Replace this paragraph with 2–3 sentences about you, in your own words.
 
-Here are some ideas to get you started:
+🔭 Right now
+Building: stor-dopamine — [one line about what it does]
+Studying: [your university specialization]
+Learning: [technologies you are learning now]
+Next up: [your next goal, e.g. moving more of my uni projects onto GitHub]
+🧰 Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Languages & styling
+
+Показати зображення
+
+Frameworks & runtimes
+
+Показати зображення
+
+DevOps & workflow
+
+Показати зображення
+
+<!-- Full list of icon names: https://skillicons.dev -->
+📌 Projects
+Project	What it is	Tech
+stor-dopamine	[Short description of the project]	Python
+Dorado	[What you did there, e.g. dashboard features, budget cycle switcher]	[Tech used]
+
+Показати зображення
+
+⚡ Recent activity
+<!--START_SECTION:activity--> <!--END_SECTION:activity-->
+📊 GitHub stats
+
+Показати зображення
+
+🐍 Contribution snake
+
+Показати зображення
+
+🤝 Connect with me
+
+Telegram LinkedIn Email
+
+🇺🇦 Українською
