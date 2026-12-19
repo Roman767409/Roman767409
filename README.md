@@ -1,4 +1,5 @@
-Hi, I'm Roman 👋
+Hi, I'm Roman 👋 · Привіт, я Роман
+🇺🇦 Українською (click to expand)
 
 I'm a [YOUR AGE]-year-old [YOUR STUDY: e.g. computer science] student in [YOUR COUNTRY/CITY]. I like [WHAT YOU LIKE: e.g. building things, understanding how stuff works, automating boring tasks]. Replace this paragraph with 2–3 sentences about you, in your own words.
 
@@ -35,12 +36,6 @@ Dorado	[What you did there, e.g. dashboard features, budget cycle switcher]	[Tec
 
 Показати зображення
 
-🐍 Contribution snake
-
-Показати зображення
-
-🤝 Connect with me
+🤝 Connect with me · Зв'язок
 
 Telegram LinkedIn Email
-
-🇺🇦 Українською
